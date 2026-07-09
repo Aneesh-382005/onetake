@@ -1,0 +1,6 @@
+{
+  "identifier": "default",
+  "description": "main window capabilities",
+  "windows": ["main", "controls"],
+  "permissions": ["core:default", "dialog:default"]
+}
